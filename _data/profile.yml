@@ -26,14 +26,14 @@ short_bio_text_justify: false
 short_bio: >-
   Tenghui's research focuses on developing efficient and accurate computational methods 
   for modeling strongly correlated systems and nonadiabatic processes in extended systems. 
-  He received his B.S. in 2021 from Zhejiang University under the supervision of Prof. Linjun Wang,
-  where he worked on time-dependent variational approaches based on surface-hopping trajectories.
-  He earned his Ph.D. in 2026 from Zhejiang University, also under the supervision of Prof. Linjun Wang.
-  His doctoral research focuses on computational spectroscopy, machine-learning electronic Hamiltonians, 
+  He received his B.S. from Zhejiang University in 2021, where he worked on time-dependent variational 
+  approaches based on surface-hopping trajectories under the supervision of Prof. Linjun Wang.
+  He earned his Ph.D. from Zhejiang University in 2026, also under Prof. Wang’s supervision.
+  His doctoral research focused on computational spectroscopy, machine learning for electronic Hamiltonians, 
   and nonadiabatic dynamics in extended systems, particularly semiconductor quantum dots. 
-  He is currently a postdoctoral researcher in the Sun lab at Rutgers University-New Brunswick,
-  where he develpes computational approaches for strongly correlated systems,
-  while exploring how artifical intelligence and machine learning can accezlerate scientific discovery.
+  He is currently a postdoctoral researcher in the Sun lab at Rutgers University–New Brunswick,
+  where he develops computational approaches for strongly correlated systems and explores 
+  how artificial intelligence and machine learning can accelerate scientific discovery.
 
 portrait_url: /assets/images/photos/portrait.jpg
 #portrait_caption: >-
@@ -50,7 +50,7 @@ education:
   date: Sep. 2017 - Jun. 2021
 
 experience:
-- name: Rutgers University-New Brunswick
+- name: Rutgers University–New Brunswick
   logo: /assets/images/badges/rutgers_badge.png
   position: Postdoctoral Researcher
   date: July. 2026 - now
